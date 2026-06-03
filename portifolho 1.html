@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<h3>ATIVIDADE 3</h3>
+   <input type="number" id="numero1" >
+    <input type="number" id="numero2"s>
+    <button onclick="realizarSoma()">Somar</button>
+
+    <script>
+        function realizarSoma() {
+            var num1 = parseFloat(document.getElementById('numero1').value);
+            var num2 = parseFloat(document.getElementById('numero2').value);
+            var total = num1 + num2;
+            alert('O valor total da soma é: ' + total);
+        }
+    </script>
+<body>
+      
